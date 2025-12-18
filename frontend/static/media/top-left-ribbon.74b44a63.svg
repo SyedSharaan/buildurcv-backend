@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="72.346466mm"
+   height="72.345901mm"
+   viewBox="0 0 72.346466 72.345901"
+   version="1.1"
+   id="svg981"
+   sodipodi:docname="top-left-ribbon.svg"
+   inkscape:version="1.1 (c4e8f9e, 2021-05-24)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview983"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.39283645"
+     inkscape:cx="-184.55518"
+     inkscape:cy="151.46252"
+     inkscape:window-width="1312"
+     inkscape:window-height="847"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1"
+     inkscape:snap-global="true"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <defs
+     id="defs978" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-68.826767,-112.32705)">
+    <g
+       id="g795"
+       transform="matrix(0.35277777,0,0,-0.35277777,68.826908,322.32694)">
+      <g
+         id="g67"
+         transform="translate(108.4212,595.2753)">
+        <path
+           d="m 0,0 -108.421,-108.421 v -16.447 L 16.447,0 Z"
+           style="fill:#202020;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path69" />
+      </g>
+      <g
+         id="g71"
+         transform="translate(131.4432,595.2753)">
+        <path
+           d="m 0,0 -131.443,-131.443 v -73.632 L 73.633,0 Z"
+           style="fill:#202020;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path73" />
+      </g>
+      <g
+         id="g75"
+         transform="translate(2.0646,595.2753)">
+        <path
+           d="M 0,0 -2.065,-2.065 V -75.698 L 73.633,0 Z"
+           style="fill:#202020;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path77" />
+      </g>
+    </g>
+  </g>
+</svg>

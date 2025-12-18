@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><!-- Created with Vectornator for iOS (http://vectornator.io/) --><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg height="100%" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="100%"
+    xmlns:vectornator="http://vectornator.io" version="1.1" viewBox="0 0 870 520.139">
+    <metadata>
+        <vectornator:setting key="DynamicGuides" value="1"/>
+        <vectornator:setting key="Units" value="Points"/>
+        <vectornator:setting key="GuidesVisible" value="1"/>
+        <vectornator:setting key="RulersVisible" value="1"/>
+        <vectornator:setting key="SnapToGuides" value="1"/>
+        <vectornator:setting key="GridSpacing" value="36"/>
+    </metadata>
+    <defs/>
+    <g id="Untitled" vectornator:layerName="Untitled">
+        <path d="M624.5+519L259.5+519L259.5+144.5C259.5+64.8223+324.322+0+404+0L480+0C559.678+0+624.5+64.8223+624.5+144.5L624.5+519Z" fill-rule="evenodd" fill="#f2f2f2" opacity="1"/>
+        <path d="M548.5+519L259.5+519L259.5+144.5C259.42+113.969+269.088+84.2103+287.096+59.5557C287.759+58.6509+288.422+57.7578+289.104+56.8745C297.815+45.4506+308.18+35.3897+319.859+27.024C320.518+26.544+321.181+26.0723+321.853+25.6006C331.625+18.838+342.196+13.3098+353.325+9.14163C353.986+8.89114+354.659+8.64017+355.331+8.39944C365.397+4.80752+375.83+2.34707+386.44+1.06352C387.098+0.973669+387.773+0.903359+388.448+0.833049C398.787-0.272421+409.215-0.272416+419.554+0.833054C420.227+0.903364+420.902+0.973674+421.568+1.06449C432.175+2.34812+442.606+4.80827+452.668+8.39949C453.341+8.64022+454.014+8.89119+454.677+9.14217C465.669+13.2577+476.115+18.7035+485.783+25.358C486.455+25.8194+487.127+26.2911+487.79+26.7628C494.336+31.4355+500.485+36.6412+506.173+42.3268C510.735+46.8872+514.986+51.7484+518.898+56.8776C519.578+57.7579+520.24+58.651+520.903+59.5543C538.911+84.2092+548.58+113.969+548.5+144.5L548.5+519Z" fill-rule="evenodd" fill="#c64756" opacity="1"/>
+        <path d="M509+335.5C509+326.663+516.163+319.5+525+319.5C533.836+319.5+541+326.663+541+335.5C541+344.337+533.836+351.5+525+351.5C516.163+351.5+509+344.337+509+335.5Z" fill-rule="evenodd" fill="#2e2e2e" opacity="1"/>
+        <path d="M469+410.5L339+410.5C335.435+410.519+332.528+407.649+332.5+404.085L332.5+113.915C332.528+110.351+335.435+107.481+339+107.5L469+107.5C472.565+107.481+475.472+110.351+475.5+113.915L475.5+404.085C475.472+407.649+472.565+410.519+469+410.5Z" fill-rule="evenodd" fill="#ffffff" opacity="1"/>
+        <path d="M332.5+201.39L475.5+201.39L475.5+201.39L475.5+203.39L475.5+203.39L332.5+203.39L332.5+203.39L332.5+201.39L332.5+201.39Z" fill-rule="evenodd" fill="#c64756" opacity="1"/>
+        <path d="M333+315.5L476+315.5L476+315.5L476+317.5L476+317.5L333+317.5L333+317.5L333+315.5L333+315.5Z" fill-rule="evenodd" fill="#c64756" opacity="1"/>
+        <path d="M377.5+107.5L379.5+107.5L379.5+107.5L379.5+411.5L379.5+411.5L377.5+411.5L377.5+411.5L377.5+107.5L377.5+107.5Z" fill-rule="evenodd" fill="#c64756" opacity="1"/>
+        <path d="M427.5+107.5L429.5+107.5L429.5+107.5L429.5+411.5L429.5+411.5L427.5+411.5L427.5+411.5L427.5+107.5L427.5+107.5Z" fill-rule="evenodd" fill="#c64756" opacity="1"/>
+    </g>
+</svg>

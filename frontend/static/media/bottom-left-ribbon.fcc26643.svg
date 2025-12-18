@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="0.24304166in"
+   height="1.297493in"
+   viewBox="0 0 6.1732583 32.956322"
+   version="1.1"
+   id="svg3391"
+   sodipodi:docname="bottom-left-ribbon.svg"
+   inkscape:version="1.1 (c4e8f9e, 2021-05-24)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview3393"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.55678311"
+     inkscape:cx="2.6940472"
+     inkscape:cy="-241.56624"
+     inkscape:window-width="1312"
+     inkscape:window-height="847"
+     inkscape:window-x="216"
+     inkscape:window-y="72"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1"
+     units="in"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <defs
+     id="defs3388">
+    <linearGradient
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(283.50882,0,0,283.50882,136.327,520.77405)"
+       spreadMethod="pad"
+       id="linearGradient121">
+      <stop
+         style="stop-opacity:1;stop-color:#fbaa19"
+         offset="0"
+         id="stop115" />
+      <stop
+         style="stop-opacity:1;stop-color:#fbaa19"
+         offset="0.18648921"
+         id="stop117" />
+      <stop
+         style="stop-opacity:1;stop-color:#fdcc09"
+         offset="1"
+         id="stop119" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-88.98837,-116.87184)">
+    <g
+       id="g4122"
+       transform="matrix(0.35277777,0,0,-0.35277777,118.74401,149.82816)">
+      <g
+         id="g95"
+         transform="translate(-84.346698,76.2435)">
+        <path
+           d="m 0,0 v -73.635 l 17.499,17.498 -0.324,73.313 z"
+           style="fill:#202020;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path97" />
+      </g>
+      <g
+         id="g99"
+         transform="translate(-79.929498)">
+        <path
+           d="M 0,0 H 12.826 L 12.809,12.809 Z"
+           style="fill:#202020;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path101" />
+      </g>
+    </g>
+  </g>
+</svg>

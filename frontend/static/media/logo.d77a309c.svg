@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?> <!-- Created with Vectornator for iOS (http://vectornator.io/) --><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg height="100%" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="100%" xmlns:vectornator="http://vectornator.io" version="1.1" viewBox="0 0 240 240">
+<metadata>
+<vectornator:setting key="DimensionsVisible" value="1"/>
+<vectornator:setting key="SnapToGrid" value="0"/>
+<vectornator:setting key="SnapToPoints" value="0"/>
+<vectornator:setting key="GuidesVisible" value="1"/>
+<vectornator:setting key="RulersVisible" value="1"/>
+<vectornator:setting key="SnapToEdges" value="0"/>
+<vectornator:setting key="DisplayWhiteBackground" value="0"/>
+<vectornator:setting key="SnapToGuides" value="1"/>
+<vectornator:setting key="GridSpacing" value="36"/>
+<vectornator:setting key="Units" value="Points"/>
+<vectornator:setting key="DynamicGuides" value="0"/>
+<vectornator:setting key="New" value="1"/>
+</metadata>
+<defs>
+<linearGradient y1="122.53" id="LinearGradient" x1="412.99" y2="279.59" x2="309.84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.568979 0 0 0.487311 -26.2121 -16.0888)">
+<stop stop-color="#f26522" offset="0"/>
+<stop stop-color="#f04823" offset="0.1"/>
+<stop stop-color="#ee3023" offset="0.21"/>
+<stop stop-color="#ed2124" offset="0.32"/>
+<stop stop-color="#ed1c24" offset="0.4"/>
+<stop stop-color="#9b0f1b" offset="0.74"/>
+<stop stop-color="#610615" offset="1"/>
+</linearGradient>
+<linearGradient y1="117.82" id="LinearGradient_2" x1="152.26" y2="453.27" x2="395.28" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.568979 0 0 0.487311 -26.2121 -16.0888)">
+<stop stop-color="#02697e" offset="0"/>
+<stop stop-color="#2ebec0" offset="1"/>
+</linearGradient>
+<linearGradient y1="220.02" id="LinearGradient_3" x1="196.67" y2="334.77" x2="311.42" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.568979 0 0 0.487311 -26.2121 -16.0888)">
+<stop stop-color="#f36e21" offset="0"/>
+<stop stop-color="#f15522" offset="0.06"/>
+<stop stop-color="#ef3c23" offset="0.14"/>
+<stop stop-color="#ee2a23" offset="0.23"/>
+<stop stop-color="#ed1f24" offset="0.32"/>
+<stop stop-color="#ed1c24" offset="0.42"/>
+<stop stop-color="#b61d21" offset="0.8"/>
+<stop stop-color="#9f1d20" offset="1"/>
+</linearGradient>
+</defs>
+<g id="Layer 1" vectornator:layerName="Layer 1">
+<g opacity="1">
+<path d="M189.158+55.58L138.029+117.741L157.039+139.446L171.969+133.598L222.392+73.8492C222.392+73.8492+229.06+65.0776+229.06+54.9075C229.06+29.6794+190.37+19.5872+190.37+19.5872C190.37+19.5872+208.543+32.0136+189.158+55.58Z" fill-rule="evenodd" fill="url(#LinearGradient)" opacity="1"/>
+<path d="M211.331+173.188C207.68+173.184+204.107+174.091+201.05+175.8C200.304+176.428+199.536+177.047+198.774+177.656L198.774+177.656C198.017+178.246+197.266+178.826+196.498+179.386L196.282+179.547C196.272+179.55+196.262+179.55+196.253+179.547C179.914+191.492+159.13+198.044+137.648+198.021C87.5781+198.021+46.9416+163.071+46.9416+119.963C46.9416+76.8559+87.5326+41.9304+137.654+41.9304C155.633+41.9067+173.208+46.4981+188.111+55.1122C191.422+51.433+199.001+41.4139+195.741+29.2311C194.603+24.9622+191.559+21.5072+187.775+18.7393C171.938+12.9319+154.887+9.94738+137.66+9.96769C67.0322+9.96769+9.78722+59.2396+9.78722+120.017C9.78722+180.794+67.0038+230.032+137.654+230.032C168.714+230.062+198.711+220.343+221.971+202.714C223.344+201.681+224.687+200.622+225.999+199.536C230.584+194.694+231.508+188.026+228.375+182.399C225.241+176.772+218.61+173.19+211.331+173.192L211.331+173.188Z" fill-rule="evenodd" fill="url(#LinearGradient_2)" opacity="1"/>
+<path d="M172.823+132.692L138.627+169.528L79.3449+110.709L79.3449+110.709L75.7831+107.172C70.6965+100.332+72.3146+91.3227+79.5657+86.1085C86.8173+80.8942+97.4578+81.0887+104.443+86.5631L104.443+86.5631L105.939+87.8789L105.939+87.8789L151.036+127.668C151.036+127.668+159.372+136.21+172.823+132.692Z" fill-rule="evenodd" fill="url(#LinearGradient_3)" opacity="1"/>
+</g>
+</g>
+</svg>
